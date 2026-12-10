@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rishita Choudhury | Data Scientist / AI Engineer / ML Engineer / Data Engineer</title>
+<meta name="description" content="Rishita Choudhury: Data Scientist, AI Engineer, ML Engineer and Data Engineer with 2+ years of fraud analytics experience. Explainable fraud detection, RAG copilots, geospatial AI and Databricks ETL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F6F8; --card:#FFFFFF; --ink:#12212E; --muted:#51616E; --line:#D5DDE3;
+  --accent:#0B6E7F; --chip:#E3EEF1; --chipink:#0A4F5B;
+  --hero:#0D1E2C; --heroink:#F2F7F9; --herosub:#A9BECA; --heroacc:#5CC4D6;
+  --head:"Bricolage Grotesque","Trebuchet MS",sans-serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0A141C; --card:#122230; --ink:#E6EEF2; --muted:#9FB0BB; --line:#25384A; --accent:#5CC4D6; --chip:#1B3342; --chipink:#BFE9F1; --hero:#0A141C}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--heroacc);outline-offset:3px;border-radius:3px}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px}
+
+.hero{background:var(--hero);color:var(--heroink);padding:72px 0 56px}
+.hero h1{font-size:clamp(3rem,9vw,5.6rem);font-weight:800;letter-spacing:-.035em}
+.roles{font-family:var(--head);font-weight:500;font-size:clamp(1.1rem,2.6vw,1.5rem);color:var(--heroacc);margin:18px 0 0}
+.pitch{color:var(--herosub);max-width:64ch;margin:22px 0 0;font-size:1.08rem}
+.pitch strong{color:var(--heroink);font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.links a{padding:10px 18px;border:1.5px solid var(--heroacc);border-radius:8px;text-decoration:none;font-weight:600;font-size:.95rem;color:var(--heroacc)}
+.links a.primary{background:var(--heroacc);color:#08202A}
+.links a:hover{opacity:.85}
+
+section{padding-top:64px}
+h2{font-size:1.7rem;font-weight:700;letter-spacing:-.01em}
+.lede{color:var(--muted);margin:8px 0 0;max-width:62ch}
+.stack{display:grid;gap:20px;margin-top:28px}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px}
+.card h3{font-size:1.3rem;font-weight:700}
+.meta{color:var(--muted);font-size:.92rem;margin:6px 0 0}
+.card ul{margin:14px 0 0;padding-left:20px;max-width:68ch}
+.card li{margin:6px 0}
+.card .more{margin:16px 0 0}
+
+.featured{border:2px solid var(--accent);padding:34px}
+.badge{display:inline-block;background:var(--accent);color:var(--hero);font-weight:600;font-size:.85rem;padding:3px 12px;border-radius:999px;margin-bottom:14px}
+@media (prefers-color-scheme:light){.badge{color:#fff}}
+.featured h3{font-size:1.7rem}
+.tagline{font-size:1.05rem;margin:10px 0 0;max-width:62ch}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:22px 0 4px;padding:16px;background:var(--bg);border-radius:10px;border:1px dashed var(--line)}
+.flow span{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px 12px;font-size:.9rem;font-weight:600}
+.flow i{color:var(--muted);font-style:normal}
+.card ul.facts{display:flex;flex-wrap:wrap;gap:12px 36px;margin:22px 0 0;padding:0;list-style:none;max-width:none}
+.facts li{margin:0}
+.facts b{display:block;font-family:var(--head);font-size:1.7rem;line-height:1.1;color:var(--accent)}
+.facts span{font-size:.88rem;color:var(--muted)}
+
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.card ul.tags{padding-left:0;max-width:none}
+.tags li{background:var(--chip);color:var(--chipink);border-radius:6px;padding:3px 10px;font-size:.85rem;font-weight:500;margin:0}
+
+.skillgrid{display:grid;gap:20px;margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.skillbox{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;padding:22px}
+.skillbox h3{font-size:1.1rem}
+.skillbox .tags{margin-top:14px}
+
+.timeline{margin-top:28px;border-left:3px solid var(--line);padding-left:26px}
+.job{position:relative;padding-bottom:30px}
+.job::before{content:"";position:absolute;left:-35px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.job h3{font-size:1.15rem}
+.job ul{margin:10px 0 0;padding-left:20px;max-width:68ch}
+.job li{margin:5px 0}
+.edu{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:28px}
+
+footer{margin-top:72px;padding:32px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+@media (max-width:560px){.card,.featured{padding:22px}.hero{padding-top:52px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Rishita Choudhury</h1>
+    <p class="roles">Data Scientist / AI Engineer / ML Engineer / Data Engineer</p>
+    <p class="pitch"><strong>Fraud analyst turned ML engineer.</strong> I spent two years detecting fraud and financial risk in high-volume transaction data at PwC and TTEC. Now I build the systems that do it at scale: explainable ML models, LLM-powered investigation copilots and reliable data pipelines.</p>
+    <nav class="links" aria-label="Contact and profiles">
+      <a class="primary" href="mailto:choudhuryrishita7@gmail.com">Email me</a>
+      <a href="https://www.linkedin.com/in/rishita-choudhury-41358a290/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/rishitachoudhury7" target="_blank" rel="noopener">GitHub</a>
+      <!-- Upload your CV as Rishita_Choudhury_CV.pdf next to this file, then delete the comment marks on the next line -->
+      <!-- <a href="Rishita_Choudhury_CV.pdf">Download CV</a> -->
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section aria-labelledby="projects">
+  <h2 id="projects">Projects</h2>
+  <p class="lede">Each project is built end to end, from raw data to a working, deployable system.</p>
+
+  <div class="stack">
+
+    <article class="card featured">
+      <span class="badge">Featured project</span>
+      <h3>AI-Powered Fraud and Banking Risk Prediction Assistant</h3>
+      <p class="tagline">A fraud detection system that does more than flag transactions. It explains every decision and helps investigators act on it.</p>
+
+      <div class="flow" aria-label="System flow">
+        <span>6.3M+ transactions</span><i>&rarr;</i>
+        <span>XGBoost model</span><i>&rarr;</i>
+        <span>SHAP explanations</span><i>&rarr;</i>
+        <span>RAG + LLM copilot</span>
+      </div>
+
+      <ul class="facts" aria-label="Key results">
+        <li><b>0.9698</b><span>PR-AUC</span></li>
+        <li><b>6.3M+</b><span>transactions analysed</span></li>
+        <li><b>SHAP</b><span>explanation for every flag</span></li>
+      </ul>
+
+      <ul>
+        <li>Engineered a production-grade XGBoost fraud classifier that reached 0.9698 PR-AUC on more than 6.3 million transactions, validated against a logistic regression baseline.</li>
+        <li>Made every prediction auditable: SHAP attributions show investigators exactly which features drove each flagged transaction.</li>
+        <li>Extended the model into an AI investigation copilot, with a RAG layer over AML compliance knowledge that grounds the LLM's analysis in retrieved evidence instead of guesswork.</li>
+        <li>Shipped it as a FastAPI service with a Streamlit interface and pgvector semantic search on Supabase.</li>
+      </ul>
+      <ul class="tags" aria-label="Technologies">
+        <li>Python</li><li>XGBoost</li><li>Logistic Regression</li><li>SHAP</li><li>FastAPI</li><li>Groq LLM</li><li>RAG</li><li>Supabase pgvector</li><li>Streamlit</li>
+      </ul>
+      <p class="more"><a href="https://github.com/rishitachoudhury7" target="_blank" rel="noopener">View code on GitHub</a></p>
+    </article>
+
+    <article class="card">
+      <h3>Scalable ETL Pipeline on Databricks with Medallion Architecture</h3>
+      <p class="meta">Data engineering</p>
+      <ul>
+        <li>Designed and built an ETL pipeline on Databricks that refines data in stages using the Medallion architecture, so every layer has one clear job.</li>
+        <li>Bronze layer: ingests raw data exactly as it arrives, preserving a reliable source of truth.</li>
+        <li>Silver layer: cleans, validates and standardizes the data with PySpark and SQL.</li>
+        <li>Gold layer: delivers curated, analytics-ready tables built for reporting and decision-making.</li>
+        <!-- Send me your project details (dataset, number of records, tools like Delta Lake, results) and I will make these points more specific -->
+      </ul>
+      <ul class="tags" aria-label="Technologies">
+        <li>Databricks</li><li>PySpark</li><li>SQL</li><li>ETL</li><li>Medallion architecture</li>
+      </ul>
+      <p class="more"><a href="https://github.com/rishitachoudhury7" target="_blank" rel="noopener">View code on GitHub</a></p>
+    </article>
+
+    <article class="card">
+      <h3>BharatGeo: Turning Street Photos into Structured Business Data</h3>
+      <p class="meta">Geospatial AI and computer vision</p>
+      <ul>
+        <li>Built an AI pipeline that reads geotagged street photos and produces schema-validated JSON of shops and signboards, using Gemini Vision with Pydantic.</li>
+        <li>Recovered GPS, PIN and Plus Code data through OCR on 13 of 13 photos, then placed each business inside its PIN boundary using GeoPandas and CRS projection.</li>
+        <li>Eliminated duplicates by merging photos of the same building through GPS proximity and Gemini verification, so each business appears once.</li>
+      </ul>
+      <ul class="tags" aria-label="Technologies">
+        <li>Python</li><li>Gemini API</li><li>Pydantic</li><li>Tesseract OCR</li><li>GeoPandas</li><li>PyProj</li><li>Pandas</li>
+      </ul>
+      <p class="more"><a href="https://github.com/rishitachoudhury7" target="_blank" rel="noopener">View code on GitHub</a></p>
+    </article>
+
+    <article class="card">
+      <h3>House Price Predictor: From Notebook to Production</h3>
+      <p class="meta">Machine learning and MLOps</p>
+      <ul>
+        <li>Placed in the top 25% on Kaggle (RMSLE 0.1276) by tuning an XGBoost regression model with Optuna hyperparameter optimization.</li>
+        <li>Took the model beyond a notebook: deployed it as a containerized FastAPI service with Pydantic validation and MLflow experiment tracking.</li>
+      </ul>
+      <ul class="tags" aria-label="Technologies">
+        <li>Python</li><li>Linear Regression</li><li>XGBoost</li><li>Optuna</li><li>MLflow</li><li>FastAPI</li><li>Docker</li>
+      </ul>
+      <p class="more"><a href="https://github.com/rishitachoudhury7" target="_blank" rel="noopener">View code on GitHub</a></p>
+    </article>
+
+  </div>
+</section>
+
+<section aria-labelledby="skills">
+  <h2 id="skills">Technical skills</h2>
+  <p class="lede">A complete toolkit across the ML lifecycle: data, pipelines, models, LLM applications and deployment.</p>
+  <div class="skillgrid">
+    <div class="skillbox">
+      <h3>Languages</h3>
+      <ul class="tags"><li>Python</li><li>SQL</li><li>PySpark</li></ul>
+    </div>
+    <div class="skillbox">
+      <h3>Machine learning</h3>
+      <ul class="tags"><li>Regression</li><li>Classification</li><li>Clustering</li><li>Anomaly detection</li><li>Reinforcement learning</li><li>Model evaluation</li><li>Scikit-learn</li><li>XGBoost</li><li>SHAP</li></ul>
+    </div>
+    <div class="skillbox">
+      <h3>Deep learning and NLP</h3>
+      <ul class="tags"><li>CNNs</li><li>RNNs</li><li>LSTMs</li><li>Transformers</li><li>TensorFlow</li><li>Keras</li><li>NLP</li></ul>
+    </div>
+    <div class="skillbox">
+      <h3>Generative AI</h3>
+      <ul class="tags"><li>LLM APIs (Gemini, Groq)</li><li>RAG</li><li>Embeddings and vector search</li><li>pgvector</li><li>OCR</li><li>Prompt design</li></ul>
+    </div>
+    <div class="skillbox">
+      <h3>Data engineering</h3>
+      <ul class="tags"><li>Databricks</li><li>ETL / ELT</li><li>Medallion architecture</li><li>PySpark</li></ul>
+    </div>
+    <div class="skillbox">
+      <h3>Analysis and BI</h3>
+      <ul class="tags"><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>EDA</li><li>Feature engineering</li><li>Statistical analysis</li><li>Power BI</li><li>Excel</li><li>Streamlit</li></ul>
+    </div>
+    <div class="skillbox">
+      <h3>MLOps and tools</h3>
+      <ul class="tags"><li>FastAPI</li><li>Docker</li><li>MLflow</li><li>Git and GitHub</li><li>AWS</li></ul>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="experience">
+  <h2 id="experience">Experience</h2>
+  <p class="lede">Two years inside fraud and risk analytics, now applied to machine learning and AI.</p>
+  <div class="timeline">
+
+    <article class="job">
+      <h3>Data Science Intern, LeMiCi Technologies</h3>
+      <p class="meta">Remote | Nov 2026 to present</p>
+      <ul>
+        <li>Developed an AI-integrated Python pipeline that uses OCR and Gemini Vision to convert geotagged street photos into a structured JSON schema of shop details.</li>
+        <li>Standardized GPS data across EPSG:4326 and EPSG:32643 with GeoPandas and assigned points to PIN codes through point-in-polygon spatial joins.</li>
+        <li>Designed rule-based matching that links nearby businesses by distance, landmark references and shared names, powering a PIN-level geospatial platform.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <h3>Data Analytics Intern, LeMiCi Technologies</h3>
+      <p class="meta">Remote | Aug to Nov 2026</p>
+      <ul>
+        <li>Analyzed datasets in Python and Excel to uncover trends that supported business decisions.</li>
+        <li>Built Power BI dashboards that turned raw data into clear, stakeholder-ready reports.</li>
+        <li>Cleaned and structured raw datasets so downstream analysis and reporting stayed accurate.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <h3>Data Analyst Intern, Dalmia Bharat</h3>
+      <p class="meta">Jul to Sep 2026</p>
+      <ul>
+        <li>Analyzed trading data with Python and SQL to identify patterns and discrepancies that informed trading desk decisions.</li>
+        <li>Wrote SQL queries and Python scripts to process trading datasets, with Excel for ad hoc reporting.</li>
+        <li>Cleaned and validated large volumes of trading data, keeping it accurate and consistent for analysis.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <h3>Transaction Monitoring Analyst, PwC</h3>
+      <p class="meta">Apr to Jul 2025</p>
+      <ul>
+        <li>Cleaned and validated compliance datasets with Python and SQL, protecting data integrity across transactional records.</li>
+        <li>Applied EDA and statistical analysis to flag anomalies and operational risk patterns in complex financial data.</li>
+        <li>Built Power BI and Excel dashboards that turned raw data into business insight, and worked with cross-functional teams to resolve compliance discrepancies.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <h3>Fraud Data Analyst, TTEC</h3>
+      <p class="meta">Feb 2024 to Apr 2025</p>
+      <ul>
+        <li>Prepared large-scale transactional datasets with Python and SQL, improving data accuracy for analysis.</li>
+        <li>Uncovered fraud patterns across high-volume customer data using statistical and diagnostic analysis.</li>
+        <li>Delivered analytics reports and Power BI visualizations that guided fraud-risk decisions.</li>
+        <li>Streamlined analytical workflows in a fast-paced, cross-functional team, improving reporting efficiency.</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<section aria-labelledby="education">
+  <h2 id="education">Education and certifications</h2>
+  <div class="edu">
+    <article class="card">
+      <h3>Master's in Data Science and Analytics</h3>
+      <p class="meta">MAKAUT | 2025 to 2027 | CGPA 8.6</p>
+    </article>
+    <article class="card">
+      <h3>Bachelor of Science</h3>
+      <p class="meta">Sister Nivedita University | 2020 to 2023 | CGPA 8.9</p>
+    </article>
+  </div>
+  <ul class="tags" aria-label="Certifications">
+    <li>AI/ML for Geodata Analysis, IIRS ISRO Dehradun</li>
+    <li>Complete Data Analyst Bootcamp, Udemy</li>
+    <li>SQL Micro Course, SkillCourse</li>
+    <li>AI Fluency, Claude 101, Claude Code 101, Anthropic</li>
+  </ul>
+</section>
+
+<footer>
+  <p>Looking for a data science, ML or AI engineering role? I would love to talk: <a href="mailto:choudhuryrishita7@gmail.com">choudhuryrishita7@gmail.com</a></p>
+</footer>
+
+</main>
+</body>
+</html>
